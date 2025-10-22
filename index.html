@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Интернет-магазин — Личный кабинет</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    
+    <section id="auth-card" class="card auth-card">
+      <h1 class="brand">ШопЗон</h1>
+      <p class="lead">Войдите в свой личный кабинет покупателя</p>
+
+      <form id="login-form" class="form" autocomplete="off" novalidate>
+        <label class="field">
+          <span>Логин</span>
+          <input id="input-username" name="username" type="text" placeholder="Имя пользователя" required />
+        </label>
+
+        <label class="field">
+          <span>Пароль</span>
+          <input id="input-password" name="password" type="password" placeholder="Пароль" required />
+        </label>
+
+        <div class="actions">
+          <button id="btn-login" type="submit" class="btn">Войти</button>
+        </div>
+
+        <p id="error-msg" class="error"></p>
+      </form>
+    </section>
+
+   
+    <section id="dashboard" class="card dashboard hidden">
+      <header class="dash-header">
+        <div class="avatar" id="user-avatar"></div>
+        <div class="user-info">
+          <h2 id="user-name">Привет, пользователь</h2>
+          <p id="user-email">email@example.com</p>
+        </div>
+        <div class="cart">
+          🛒 <span id="cart-count">0</span>
+        </div>
+        <button id="btn-logout" class="btn btn-ghost">Выйти</button>
+      </header>
+
+      <h3>Каталог товаров</h3>
+      <div class="product-grid" id="product-grid"></div>
+    </section>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
